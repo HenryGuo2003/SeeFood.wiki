@@ -1,4 +1,4 @@
 # Welcome to the SeeFood wiki!
 
-###  I. General Information
-[https://github.com/HenryGuo2003/SeeFood.wiki.git](Team Members)
+###  I. General
+a. [[https://github.com/HenryGuo2003/SeeFood.wiki.git]](Team Members)
