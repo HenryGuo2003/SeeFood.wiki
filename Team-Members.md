@@ -3,3 +3,7 @@
 Kathryn Kingsley:
       _Junior Software Engineering student at the University of Texas at Dallas. Previous experience using REST  API, 
        creating GUIs, and knowledge of Java and C programming languages_
+
+Hung-Jui Guo:
+      _Ph.D. Conputer Science student at the University of Texas at Dallas. Previous research experience was about Computer Vision and Machine Learning. Developing with C, Python (with Keras and Tensorflow), Java and Matlab_
+       Here is my Linkin page: https://www.linkedin.com/in/hung-jui-guo-0a218aa1/
