@@ -3,6 +3,6 @@ Welcome to **SeeFood**! A group of diners can have a very difficult time decidin
 This wiki is the main source of documentation for the developers working with or curious about the SeeFood project.
 
 ## General
-[[Team Members]]
 
-[[User Stories]]
+a. [[Team Members]]
+b. [[User Stories]]
