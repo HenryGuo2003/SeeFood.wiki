@@ -1,4 +1,4 @@
 # Welcome to the SeeFood wiki!
 
-** I. General**
+##I. General
 a. [[Team Members]]
