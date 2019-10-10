@@ -4,6 +4,6 @@ This wiki is the main source of documentation for the developers working with or
 
 ## General
 
-[[Team Members]]
+   a. [[Team Members]]
 
-[[User Stories]]
+   b. [[User Stories]]
