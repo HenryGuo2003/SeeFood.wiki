@@ -5,5 +5,9 @@ Kathryn Kingsley:
        creating GUIs, and knowledge of Java and C programming languages_
 
 Hung-Jui Guo:
-      Ph.D. Conputer Science student at the University of Texas at Dallas. Previous research experience was about Computer Vision and Machine Learning. Developing with C, Python (with Keras and Tensorflow), Java and Matlab.<br/>
+      Ph.D. Computer Science student at the University of Texas at Dallas. Previous research experience was about Computer Vision and Machine Learning. Developing with C, Python (with Keras and Tensorflow), Java and Matlab.<br/>
        Here is my Linkin page: https://www.linkedin.com/in/hung-jui-guo-0a218aa1/
+
+Kwonyoung Lee:
+      Junior Computer Science student at the University of Texas at Dallas. Knowledge of Java, C and C++ programming 
+      languages
