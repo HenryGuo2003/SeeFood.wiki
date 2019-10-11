@@ -16,7 +16,6 @@ James Dao:
       Junior Computer Science student at The University of Texas at Dallas. Knowledge of Java and C++ programming
       languages with previous experience creating GUIs. Previous relevant courses include Computer Architecture, 
       Algorithms & Datastructures II, and Discrete Mathematics II.
-      
 LinkedIn page: https://www.linkedin.com/in/jamesduydao/
 
 Brendan Frost: 
