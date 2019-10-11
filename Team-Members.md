@@ -12,6 +12,11 @@ Kwonyoung Lee:
       Junior Computer Science student at the University of Texas at Dallas. Knowledge of Java, C and C++ programming 
       languages
 
+James Dao:
+      Junior Computer Science student at The University of Texas at Dallas. Knowledge of Java and C++ programming
+      languages with previous experience creating GUIs. Previous relevant courses include Computer Architecture, 
+      Algorithms & Datastructures II, and Discrete Mathematics II.
+
 Brendan Frost: 
       Junior Software Engineering student at the University of Texas at Dallas. Knowledge of Java, C, C#, and C++ 
       programming languages.
