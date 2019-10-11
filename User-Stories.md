@@ -5,6 +5,8 @@ Chosen scenario: <Scenario Number>. <Copy scenario description from the Wiki>
 User Stories
 ============
 
+“As a [user], I want [function], so that [value]”
+
 1: <UserStory Name> (<Estimated units>)
 <UserStory Text>
 
