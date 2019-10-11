@@ -11,3 +11,7 @@ Hung-Jui Guo:
 Kwonyoung Lee:
       Junior Computer Science student at the University of Texas at Dallas. Knowledge of Java, C and C++ programming 
       languages
+
+Brendan Frost: 
+      Junior Software Engineering student at the University of Texas at Dallas. Knowledge of Java, C, C#, and C++ 
+      programming languages.
